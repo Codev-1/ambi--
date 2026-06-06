@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrimonial Biodata</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            background: #fdfbf7;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+
+        .biodata-card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 650px;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(184, 150, 110, 0.15);
+            border: 2px solid #eaddca;
+            padding: 50px 40px;
+            position: relative;
+            box-sizing: border-box;
+            background-image: radial-gradient(rgba(234, 218, 194, 0.1) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+
+        /* Traditional Elegant Borders */
+        .biodata-card::before {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border: 1px solid #d4af37;
+            border-radius: 12px;
+            pointer-events: none;
+            opacity: 0.6;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .ganesha-symbol {
+            font-size: 28px;
+            color: #b94a24;
+            margin-bottom: 5px;
+        }
+
+        .mantra {
+            font-size: 14px;
+            font-weight: 600;
+            color: #b94a24;
+            letter-spacing: 0.05em;
+            margin: 0 0 10px 0;
+        }
+
+        .title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 52px;
+            color: #8c6239;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #8c6239;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            border-bottom: 2px solid #eaddca;
+            padding-bottom: 6px;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::after {
+            content: '✨';
+            font-size: 12px;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px 24px;
+        }
+
+        .full-width {
+            grid-column: span 2;
+        }
+
+        .data-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .label {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #a08060;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            margin-bottom: 2px;
+        }
+
+        .value {
+            font-size: 15px;
+            color: #2c2520;
+            font-weight: 500;
+        }
+
+        .highlight-value {
+            color: #b94a24;
+            font-weight: 600;
+        }
+
+        @media (max-width: 500px) {
+            .grid-layout {
+                grid-template-columns: 1fr;
+            }
+            .full-width {
+                grid-column: span 1;
+            }
+            .biodata-card {
+                padding: 35px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="biodata-card">
+        <div class="header">
+            <div class="ganesha-symbol">🔱</div>
+            <p class="mantra">|| श्री गणेशाय नमः ||</p>
+            <h1 class="title">Biodata</h1>
+        </div>
+
+        <!-- Personal Details Section -->
+        <div class="section">
+            <h2 class="section-title">Personal Details</h2>
+            <div class="grid-layout">
+                <div class="data-item full-width">
+                    <span class="label">Full Name</span>
+                    <span class="value" style="font-size: 18px; font-weight: 700; color: #8c6239;">Ambika Suresh Runghe</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Date of Birth</span>
+                    <span class="value">07/10/2002</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Height</span>
+                    <span class="value">5'4" (163 cm)</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Place of Birth</span>
+                    <span class="value">Tumsar</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Religion</span>
+                    <span class="value">Hindu</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Caste</span>
+                    <span class="value highlight-value">Lonari Kunbi</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Rashi</span>
+                    <span class="value">Aries (Mesha)</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Blood Group</span>
+                    <span class="value">A+</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Higher Education</span>
+                    <span class="value">12th + GNM Nursing</span>
+                </div>
+                <div class="data-item full-width">
+                    <span class="label">Job / Occupation</span>
+                    <span class="value" style="font-weight: 600; color: #2e6f40;">Nursing Professional</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Family Details Section -->
+        <div class="section">
+            <h2 class="section-title">Family Profile</h2>
+            <div class="grid-layout">
+                <div class="data-item">
+                    <span class="label">Father's Name</span>
+                    <span class="value">Suresh Runghe</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Mother's Name</span>
+                    <span class="value">Urmila Runghe</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Sisters</span>
+                    <span class="value">2 Married</span>
+                </div>
+                <div class="data-item">
+                    <span class="label">Brothers</span>
+                    <span class="value">None</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Details Section -->
+        <div class="section" style="margin-bottom: 0;">
+            <h2 class="section-title">Contact Information</h2>
+            <div class="grid-layout">
+                <div class="data-item full-width">
+                    <span class="label">Mobile Number</span>
+                    <span class="value" style="font-weight: 600; letter-spacing: 0.05em;">+91 9589657316</span>
+                </div>
+                <div class="data-item full-width">
+                    <span class="label">Residential Address</span>
+                    <span class="value" style="line-height: 1.5;">Ramakona, Th. Sausar, Dist. Pandhurna</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
